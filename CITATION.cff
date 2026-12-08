@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you cite this preliminary public reading edition, please use the preferred citation below."
+title: "The Architecture of Opportunity: Time, Power, Talent, and the Hidden Economics of Human Advancement"
+abstract: "An illustrated interdisciplinary nonfiction examination of how institutional rules, capital pipelines, daily time constraints, household financial buffers, distribution bottlenecks, and failure-absorption mechanisms shape human opportunity and creative sustainability. Preliminary Public Reading Edition (Version 0.1, December 2026; not peer-reviewed; full direct human-source verification and independent numerical replication remain pending)."
+authors:
+  - family-names: "Page"
+    given-names: "Valentina Jewel"
+    orcid: "https://orcid.org/0009-0007-6138-5468"
+version: "0.1"
+date-released: "2026-12-08"
+url: "https://github.com/RainCityPhoenix/The-Architecture-of-Opportunity"
+keywords:
+  - "economics"
+  - "institutional power"
+  - "artificial intelligence"
+  - "human potential"
+  - "economic mobility"
+  - "independent research"
+  - "public policy"
+preferred-citation:
+  type: book
+  title: "The Architecture of Opportunity: Time, Power, Talent, and the Hidden Economics of Human Advancement"
+  authors:
+    - family-names: "Page"
+      given-names: "Valentina Jewel"
+      orcid: "https://orcid.org/0009-0007-6138-5468"
+  version: "0.1"
+  year: 2026
+  month: 12
+  date-released: "2026-12-08"
+  url: "https://github.com/RainCityPhoenix/The-Architecture-of-Opportunity"
+  notes: "December 2026 Preliminary Public Reading Edition (Version 0.1). Copyright 2026 Valentina Jewel Page, All Rights Reserved. Not peer-reviewed; full direct human-source verification and independent numerical replication remain pending."

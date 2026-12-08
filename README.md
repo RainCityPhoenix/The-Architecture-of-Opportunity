@@ -2,9 +2,10 @@
 
 ### *Time, Power, Talent, and the Hidden Economics of Human Advancement*
 
-**Author:** Valentina Jewel Page  
-**Edition:** December 2026 Preliminary Public Reading Edition — **Version 0.1**  
-**Copyright:** © 2026 Valentina Jewel Page. All Rights Reserved. *(See [COPYRIGHT.md](COPYRIGHT.md).)*
+**Author:** Valentina Jewel Page ([ORCID: `0009-0007-6138-5468`](https://orcid.org/0009-0007-6138-5468))  
+**Edition:** December 2026 Preliminary Public Reading Edition — **Version 0.1** (December 8, 2026)  
+**Copyright:** © 2026 Valentina Jewel Page. All Rights Reserved. *(See [COPYRIGHT.md](COPYRIGHT.md).)*  
+**Citation Metadata:** [CITATION.cff](CITATION.cff) *(No DOI assigned yet.)*
 
 ---
 
