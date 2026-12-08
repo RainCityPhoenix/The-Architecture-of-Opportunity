@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 495" width="760" height="495">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <pattern id="diagHatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#B8934A" fill-opacity="0.32"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#0E1A2B" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="dotPattern" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#3B526B" fill-opacity="0.18"/>
+      <circle cx="4" cy="4" r="1.5" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 12.8px; font-style: italic; fill: #3B526B; }
+      .sec { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: bold; fill: #0E1A2B; letter-spacing: 0.3px; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="495" fill="#F7F3EA"/>
+  <rect x="12" y="12" width="736" height="471" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="18" y="18" width="724" height="459" fill="none" stroke="#B8934A" stroke-width="1.0"/>
+  <text x="32" y="46" class="title">Figure 6.2 — SIPP Hardship Associations vs. Entrepreneurship Null</text>
+  <text x="32" y="67" class="subtitle">2023–2024 U.S. Census SIPP (240 Fay&#x27;s BRR replicate weights; corrected EJB1..7_CLWRK [7, 8]).</text>
+  <line x1="32" y1="78" x2="728" y2="78" stroke="#0E1A2B" stroke-width="1.4"/>
+  <text x="32" y="102" class="sec">PANEL A — HARDSHIP SAMPLE (N = 6,097, AGES 25–54)</text>
+  <rect x="448" y="89" width="14" height="13" fill="#0E1A2B"/>
+  <text x="468" y="101" class="small">&lt;$400 Reserves</text>
+  <rect x="590" y="89" width="14" height="13" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.1"/>
+  <text x="610" y="101" class="small">&gt;=$25,000</text>
+  <text x="238" y="146" text-anchor="end" class="lbl-bold">Rent / Mortgage Delinquency</text>
+  <rect x="250" y="122" width="228.8" height="22" fill="#0E1A2B"/>
+  <text x="486.8" y="138" class="lbl-bold">14.3%</text>
+  <rect x="250" y="148" width="19.2" height="22" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="277.2" y="164" class="lbl">1.2%</text>
+  <text x="238" y="214" text-anchor="end" class="lbl-bold">Utility Bill Delinquency</text>
+  <rect x="250" y="190" width="347.2" height="22" fill="#0E1A2B"/>
+  <text x="605.2" y="206" class="lbl-bold">21.7%</text>
+  <rect x="250" y="216" width="33.6" height="22" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="291.6" y="232" class="lbl">2.1%</text>
+  <line x1="250" y1="116" x2="250" y2="250" stroke="#0E1A2B" stroke-width="1.5"/>
+  <line x1="32" y1="268" x2="728" y2="268" stroke="#D8D1C2" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="32" y="294" class="sec">PANEL B — ENTREPRENEURSHIP SUBSAMPLE (N = 4,890 NON-SELF-EMPLOYED BASELINE)</text>
+  <rect x="32" y="308" width="696" height="122" rx="4" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.5"/>
+  <text x="48" y="334" class="lbl-bold">Overall 1-Year Self-Employment Entry Rate:  2.05%   (Weighted Mean = 0.02053)</text>
+  <text x="48" y="358" class="lbl">Regression Estimate (asinh baseline bank reserves, LPM):  beta = -0.00002  (SE = 0.00128)</text>
+  <text x="48" y="382" class="lbl-bold">95% Confidence Interval:  [-0.00253, +0.00250]   |   p = 0.9894  (Logit AME p = 0.9986)</text>
+  <text x="48" y="410" class="small">Result: No statistically significant association detected in the studied model and 1-year period (Holm_4 = 1.0000).</text>
+  <line x1="32" y1="445" x2="728" y2="445" stroke="#D8D1C2" stroke-width="1.1"/>
+  <text x="32" y="461" class="caption">Source: U.S. Census Bureau SIPP 2024 &amp; 2025 public-use panels (Stage 25 audited scripts).</text>
+  <text x="32" y="477" class="caption">Limitations: Panel A reports observational associations (not causal protection); Panel B uses distinct non-SE subsample (N=4,890).</text>
+</svg>

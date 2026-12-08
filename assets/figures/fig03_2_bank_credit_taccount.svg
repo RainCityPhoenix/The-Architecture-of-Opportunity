@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" height="412" role="img" aria-label="Figure 3.2 — How Commercial Bank Loans Create Deposits">
+
+  <defs>
+    <pattern id="hatchGold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B8934A" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatchSlate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.18"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#3B526B" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchNavy" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0E1A2B" fill-opacity="0.12"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8934A"/>
+    </marker>
+    <style>
+      .t-title { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: bold; fill: #0E1A2B; }
+      .t-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #4A5568; }
+      .t-sec { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: bold; fill: #0E1A2B; }
+      .t-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0E1A2B; }
+      .t-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; fill: #0E1A2B; }
+      .t-muted { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #4A5568; }
+      .t-val { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0E1A2B; }
+      .t-white { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .t-cap { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #4A5568; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="412" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="740" height="392" fill="none" stroke="#D8D1C2" stroke-width="1.5"/>
+  <rect x="10" y="10" width="740" height="6" fill="#0E1A2B"/>
+  <text x="24" y="42" class="t-title">Figure 3.2 — How Commercial Bank Loans Create Deposits</text>
+  <text x="24" y="62" class="t-sub">Simultaneous balance-sheet expansion vs. the textbook &#x27;intermediary of prior savings&#x27; myth</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#B8934A" stroke-width="1.8"/>
+
+  <!-- Step 1: Loan Origination -->
+  <text x="28" y="98" class="t-sec">Step 1: Commercial Bank Approves a $100,000 Business Loan (New Money Created)</text>
+
+  <!-- Bank T-Account -->
+  <rect x="28" y="110" width="336" height="128" rx="5" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="28" y="110" width="336" height="26" rx="5" fill="#0E1A2B"/>
+  <text x="196" y="128" text-anchor="middle" class="t-white">Commercial Bank Balance Sheet</text>
+  <line x1="196" y1="136" x2="196" y2="238" stroke="#0E1A2B" stroke-width="1.4"/>
+  <text x="112" y="156" text-anchor="middle" class="t-lbl">Assets</text>
+  <text x="280" y="156" text-anchor="middle" class="t-lbl">Liabilities</text>
+  <line x1="38" y1="163" x2="354" y2="163" stroke="#D8D1C2"/>
+  <rect x="38" y="172" width="148" height="54" rx="4" fill="#E6EBF1" stroke="#3B526B"/>
+  <text x="112" y="194" text-anchor="middle" class="t-val">+$100,000</text>
+  <text x="112" y="213" text-anchor="middle" class="t-body">New Loan Asset</text>
+  <rect x="206" y="172" width="148" height="54" rx="4" fill="url(#hatchGold)" stroke="#B8934A" stroke-width="1.6"/>
+  <text x="280" y="194" text-anchor="middle" class="t-val">+$100,000</text>
+  <text x="280" y="213" text-anchor="middle" class="t-body">New Bank Deposit</text>
+
+  <!-- Arrow -->
+  <line x1="364" y1="174" x2="392" y2="174" stroke="#B8934A" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Borrower T-Account -->
+  <rect x="396" y="110" width="336" height="128" rx="5" fill="#FFFFFF" stroke="#3B526B" stroke-width="1.8"/>
+  <rect x="396" y="110" width="336" height="26" rx="5" fill="#3B526B"/>
+  <text x="564" y="128" text-anchor="middle" class="t-white">Borrower Balance Sheet</text>
+  <line x1="564" y1="136" x2="564" y2="238" stroke="#3B526B" stroke-width="1.4"/>
+  <text x="480" y="156" text-anchor="middle" class="t-lbl">Assets</text>
+  <text x="648" y="156" text-anchor="middle" class="t-lbl">Liabilities</text>
+  <line x1="406" y1="163" x2="722" y2="163" stroke="#D8D1C2"/>
+  <rect x="406" y="172" width="148" height="54" rx="4" fill="url(#hatchGold)" stroke="#B8934A" stroke-width="1.6"/>
+  <text x="480" y="194" text-anchor="middle" class="t-val">+$100,000</text>
+  <text x="480" y="213" text-anchor="middle" class="t-body">Spendable Deposit</text>
+  <rect x="574" y="172" width="148" height="54" rx="4" fill="#E6EBF1" stroke="#3B526B"/>
+  <text x="648" y="194" text-anchor="middle" class="t-val">+$100,000</text>
+  <text x="648" y="213" text-anchor="middle" class="t-body">Loan Obligation</text>
+
+  <!-- Step 2 & Hard Constraints -->
+  <rect x="28" y="256" width="336" height="96" rx="6" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="1.5"/>
+  <text x="42" y="280" class="t-sec">Step 2: Repayment Destroys Deposits</text>
+  <text x="42" y="302" class="t-body">• Principal repayment shrinks both the bank's</text>
+  <text x="52" y="319" class="t-body">loan asset and the deposit liability.</text>
+  <text x="42" y="339" class="t-muted">Loans create deposits; they do NOT simply</text>
+
+  <rect x="396" y="256" width="336" height="96" rx="6" fill="#F3EBD8" stroke="#B8934A" stroke-width="1.6"/>
+  <text x="410" y="280" class="t-sec">Three Real-World Limits on Credit</text>
+  <text x="410" y="302" class="t-body">1. Regulatory capital &amp; liquidity ratios</text>
+  <text x="410" y="320" class="t-body">2. Central-bank policy interest rates</text>
+  <text x="410" y="338" class="t-body">3. Creditworthy borrower demand &amp; risk</text>
+
+  <line x1="24" y1="366" x2="736" y2="366" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="24" y="382" class="t-cap">Source: McLeay, Radia &amp; Thomas, &#x27;Money Creation in the Modern Economy,&#x27; Bank of England Quarterly Bulletin 2014 Q1, pp. 14–27.</text>
+  <text x="24" y="399" class="t-cap">Note: Illustrative $100,000 accounting example. Commercial banks cannot create unlimited money; credit is bounded by capital and rate constraints.</text>
+</svg>

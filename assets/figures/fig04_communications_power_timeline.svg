@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 425" width="920" height="425">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.65"/>
+    </pattern>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.28"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0E1A2B" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="dotPattern" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#3B526B" fill-opacity="0.18"/>
+      <circle cx="3" cy="3" r="1.1" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 12.5px; font-style: italic; fill: #3B526B; }
+      .sec { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #0E1A2B; letter-spacing: 0.6px; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 10px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="425" fill="#F7F3EA"/>
+  <rect x="14" y="14" width="892" height="397" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.6"/>
+  <rect x="20" y="20" width="880" height="385" fill="none" stroke="#B8934A" stroke-width="0.9"/>
+  <text x="36" y="48" class="title">Figure 4.1 — Historical Architecture of Communications Power (1775–2026)</text>
+  <text x="36" y="67" class="subtitle">Distinguishing First Amendment state action, expired wartime control, technical treaties (UPU), and private platform curation.</text>
+  <line x1="36" y1="78" x2="884" y2="78" stroke="#0E1A2B" stroke-width="1.2"/>
+  <line x1="56" y1="235" x2="864" y2="235" stroke="#0E1A2B" stroke-width="2.5"/>
+  <line x1="86" y1="194" x2="86" y2="225" stroke="#3B526B" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <circle cx="86" cy="235" r="6" fill="#B8934A" stroke="#0E1A2B" stroke-width="1.5"/>
+  <rect x="36" y="102" width="116" height="92" rx="3" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="42" y="119" class="lbl-bold" style="fill:#0E1A2B; font-size:10.5px;">1775–1792</text>
+  <text x="42" y="135" class="lbl-bold" style="font-size:10.5px;">Postal Subsidies</text>
+  <text x="42" y="151" class="small" style="font-size:9px;">Continental Post &amp;</text>
+  <text x="42" y="164" class="small" style="font-size:9px;">1792 Act (1–1.5¢</text>
+  <text x="42" y="177" class="small" style="font-size:9px;">press rates)</text>
+  <line x1="192" y1="268" x2="192" y2="245" stroke="#3B526B" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <circle cx="192" cy="235" r="6" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.5"/>
+  <rect x="142" y="268" width="116" height="92" rx="3" fill="#F7F3EA" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="148" y="285" class="lbl-bold" style="fill:#B8934A; font-size:10.5px;">1866–1874</text>
+  <text x="148" y="301" class="lbl-bold" style="font-size:10.5px;">Telegraph &amp; UPU</text>
+  <text x="148" y="317" class="small" style="font-size:9px;">WU–AP exclusivity;</text>
+  <text x="148" y="330" class="small" style="font-size:9px;">1874 Treaty of Bern</text>
+  <text x="148" y="343" class="small" style="font-size:9px;">(admin treaty)</text>
+  <line x1="298" y1="194" x2="298" y2="225" stroke="#3B526B" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <circle cx="298" cy="235" r="6" fill="#B8934A" stroke="#0E1A2B" stroke-width="1.5"/>
+  <rect x="248" y="102" width="116" height="92" rx="3" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="254" y="119" class="lbl-bold" style="fill:#0E1A2B; font-size:10.5px;">1913</text>
+  <text x="254" y="135" class="lbl-bold" style="font-size:10.5px;">Kingsbury</text>
+  <text x="254" y="151" class="small" style="font-size:9px;">AT&amp;T interconnection</text>
+  <text x="254" y="164" class="small" style="font-size:9px;">commitment;</text>
+  <text x="254" y="177" class="small" style="font-size:9px;">regulated monopoly</text>
+  <line x1="404" y1="268" x2="404" y2="245" stroke="#3B526B" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <circle cx="404" cy="235" r="6" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.5"/>
+  <rect x="354" y="268" width="116" height="92" rx="3" fill="#F7F3EA" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="360" y="285" class="lbl-bold" style="fill:#B8934A; font-size:10.5px;">Sept–Oct 1917</text>
+  <text x="360" y="301" class="lbl-bold" style="font-size:10.5px;">Milwaukee Leader</text>
+  <text x="360" y="317" class="small" style="font-size:9px;">2nd-class permit</text>
+  <text x="360" y="330" class="small" style="font-size:9px;">revoked (Burleson,</text>
+  <text x="360" y="343" class="small" style="font-size:9px;">255 U.S. 407)</text>
+  <line x1="510" y1="194" x2="510" y2="225" stroke="#3B526B" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <circle cx="510" cy="235" r="6" fill="#B8934A" stroke="#0E1A2B" stroke-width="1.5"/>
+  <rect x="460" y="102" width="116" height="92" rx="3" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="466" y="119" class="lbl-bold" style="fill:#0E1A2B; font-size:10.5px;">1918–1919</text>
+  <text x="466" y="135" class="lbl-bold" style="font-size:10.5px;">Proclamation 1466</text>
+  <text x="466" y="151" class="small" style="font-size:9px;">Temp. wire control</text>
+  <text x="466" y="164" class="small" style="font-size:9px;">(exp. Jul 31, 1919;</text>
+  <text x="466" y="177" class="small" style="font-size:9px;">4-mo rate tail)</text>
+  <line x1="616" y1="268" x2="616" y2="245" stroke="#3B526B" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <circle cx="616" cy="235" r="6" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.5"/>
+  <rect x="566" y="268" width="116" height="92" rx="3" fill="#F7F3EA" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="572" y="285" class="lbl-bold" style="fill:#B8934A; font-size:10.5px;">1934 / 1945</text>
+  <text x="572" y="301" class="lbl-bold" style="font-size:10.5px;">§ 606 &amp; AP v. US</text>
+  <text x="572" y="317" class="small" style="font-size:9px;">Radio vs. war-only</text>
+  <text x="572" y="330" class="small" style="font-size:9px;">wire triggers; AP</text>
+  <text x="572" y="343" class="small" style="font-size:9px;">antitrust ruling</text>
+  <line x1="722" y1="194" x2="722" y2="225" stroke="#3B526B" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <circle cx="722" cy="235" r="6" fill="#B8934A" stroke="#0E1A2B" stroke-width="1.5"/>
+  <rect x="672" y="102" width="116" height="92" rx="3" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="678" y="119" class="lbl-bold" style="fill:#0E1A2B; font-size:10.5px;">1982–1984</text>
+  <text x="678" y="135" class="lbl-bold" style="font-size:10.5px;">AT&amp;T Breakup</text>
+  <text x="678" y="151" class="small" style="font-size:9px;">MFJ divests 7 Baby</text>
+  <text x="678" y="164" class="small" style="font-size:9px;">Bells; opens data</text>
+  <text x="678" y="177" class="small" style="font-size:9px;">networking</text>
+  <line x1="828" y1="268" x2="828" y2="245" stroke="#3B526B" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <circle cx="828" cy="235" r="6" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.5"/>
+  <rect x="770" y="268" width="116" height="92" rx="3" fill="#F7F3EA" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="776" y="285" class="lbl-bold" style="fill:#B8934A; font-size:10.5px;">2006–2026</text>
+  <text x="776" y="301" class="lbl-bold" style="font-size:10.5px;">Platforms &amp; AI</text>
+  <text x="776" y="317" class="small" style="font-size:9px;">Playlists, social</text>
+  <text x="776" y="330" class="small" style="font-size:9px;">proof, Live Nation</text>
+  <text x="776" y="343" class="small" style="font-size:9px;">verdict &amp; Gilly 2016</text>
+  <line x1="36" y1="383" x2="884" y2="383" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="36" y="399" class="caption">Source: 1 Stat. 232; 40 Stat. 904; 41 Stat. 157 § 1; 255 U.S. 407; 326 U.S. 1; 47 U.S.C. § 606; Gilly v. Ocwen (2016).</text>
+</svg>

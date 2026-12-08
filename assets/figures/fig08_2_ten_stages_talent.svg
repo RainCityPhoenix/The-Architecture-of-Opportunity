@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 485" width="760" height="485">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <pattern id="diagHatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#B8934A" fill-opacity="0.32"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#0E1A2B" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="dotPattern" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#3B526B" fill-opacity="0.18"/>
+      <circle cx="4" cy="4" r="1.5" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 12.8px; font-style: italic; fill: #3B526B; }
+      .sec { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: bold; fill: #0E1A2B; letter-spacing: 0.3px; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="485" fill="#F7F3EA"/>
+  <rect x="12" y="12" width="736" height="461" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="18" y="18" width="724" height="449" fill="none" stroke="#B8934A" stroke-width="1.0"/>
+  <text x="32" y="46" class="title">Figure 8.2 — Ten Stages of Converting Latent Ability into Sustainability</text>
+  <text x="32" y="67" class="subtitle">Why commercial chart rankings (Stage 9) cannot serve as a direct measurement of inherent talent (Stage 1).</text>
+  <line x1="32" y1="78" x2="728" y2="78" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="34" y="96" width="336" height="54" rx="4" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="34" y="96" width="8" height="54" fill="#B8934A"/>
+  <text x="52" y="119" class="lbl-inv">1. Latent Ability</text>
+  <text x="52" y="138" class="small" style="fill:#F7F3EA;">Never measured by sales</text>
+  <rect x="390" y="96" width="336" height="54" rx="4" fill="#F7F3EA" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="390" y="96" width="8" height="54" fill="#B8934A"/>
+  <text x="408" y="119" class="lbl-bold">2. Training Access</text>
+  <text x="408" y="138" class="small" style="fill:#3B526B;">Lessons, instruments, schools</text>
+  <rect x="34" y="162" width="336" height="54" rx="4" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="34" y="162" width="8" height="54" fill="#B8934A"/>
+  <text x="52" y="185" class="lbl-bold">3. Practice Time</text>
+  <text x="52" y="204" class="small" style="fill:#3B526B;">Protected schedule blocks</text>
+  <rect x="390" y="162" width="336" height="54" rx="4" fill="#F7F3EA" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="390" y="162" width="8" height="54" fill="#B8934A"/>
+  <text x="408" y="185" class="lbl-bold">4. Financial Resilience</text>
+  <text x="408" y="204" class="small" style="fill:#3B526B;">Buffers against slow months</text>
+  <rect x="34" y="228" width="336" height="54" rx="4" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="34" y="228" width="8" height="54" fill="#B8934A"/>
+  <text x="52" y="251" class="lbl-bold">5. Geographic Access</text>
+  <text x="52" y="270" class="small" style="fill:#3B526B;">Studios, venues, music hubs</text>
+  <rect x="390" y="228" width="336" height="54" rx="4" fill="#F7F3EA" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="390" y="228" width="8" height="54" fill="#B8934A"/>
+  <text x="408" y="251" class="lbl-bold">6. Networks</text>
+  <text x="408" y="270" class="small" style="fill:#3B526B;">Producers, agents, peers</text>
+  <rect x="34" y="294" width="336" height="54" rx="4" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="34" y="294" width="8" height="54" fill="#B8934A"/>
+  <text x="52" y="317" class="lbl-bold">7. Institutional Invest.</text>
+  <text x="52" y="336" class="small" style="fill:#3B526B;">Advances, A&amp;R, budgets</text>
+  <rect x="390" y="294" width="336" height="54" rx="4" fill="#F7F3EA" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="390" y="294" width="8" height="54" fill="#B8934A"/>
+  <text x="408" y="317" class="lbl-bold">8. Distribution</text>
+  <text x="408" y="336" class="small" style="fill:#3B526B;">Playlists, radio, algorithms</text>
+  <rect x="34" y="360" width="336" height="54" rx="4" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="34" y="360" width="8" height="54" fill="#B8934A"/>
+  <text x="52" y="383" class="lbl-bold">9. Commercial Recog.</text>
+  <text x="52" y="402" class="small" style="fill:#3B526B;">Streams, tickets, charts</text>
+  <rect x="390" y="360" width="336" height="54" rx="4" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="390" y="360" width="8" height="54" fill="#B8934A"/>
+  <text x="408" y="383" class="lbl-inv">10. Sustainability</text>
+  <text x="408" y="402" class="small" style="fill:#F7F3EA;">Multi-year viable livelihood</text>
+  <line x1="32" y1="435" x2="728" y2="435" stroke="#D8D1C2" stroke-width="1.1"/>
+  <text x="32" y="451" class="caption">Source: ORION MUSE Framework (Stage 32). Analytical pipeline distinguishing ability, access, visibility, and livelihood.</text>
+  <text x="32" y="467" class="caption">Limitation: Observational organizing framework; multi-year compounding across stages remains a testable hypothesis.</text>
+</svg>

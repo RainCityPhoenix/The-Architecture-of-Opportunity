@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.6"/>
+    </pattern>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.30"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dotPattern" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.16"/>
+      <circle cx="3.5" cy="3.5" r="1.3" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #3B526B; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="430" fill="#F7F3EA"/>
+  <rect x="14" y="14" width="892" height="402" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.6"/>
+  <rect x="20" y="20" width="880" height="390" fill="none" stroke="#B8934A" stroke-width="0.9"/>
+  <text x="36" y="48" class="title">Figure 7.3 — Absolute Income Mobility at Age 30 (1940 vs. 1980s Birth Cohorts)</text>
+  <text x="36" y="68" class="subtitle">Share of U.S. children earning more than their parents in inflation-adjusted household income at age 30.</text>
+  <line x1="36" y1="80" x2="884" y2="80" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="230" y="183" text-anchor="end" class="lbl-bold" style="font-size:13.5px;">1940 Birth Cohort</text>
+  <rect x="240" y="155" width="468.0" height="44" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.5"/>
+  <text x="720.0" y="183" class="lbl-bold" style="font-size:14px;">~90% outearned parents</text>
+  <text x="230" y="278" text-anchor="end" class="lbl-bold" style="font-size:13.5px;">1980s Birth Cohort</text>
+  <rect x="240" y="250" width="260.0" height="44" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.5"/>
+  <text x="512.0" y="278" class="lbl-bold" style="font-size:14px;">~50% outearned parents</text>
+  <line x1="240" y1="135" x2="240" y2="335" stroke="#0E1A2B" stroke-width="1.5"/>
+  <text x="240" y="362" class="small">Metric: Share of children exceeding parents in inflation-adjusted household income at age 30.</text>
+  <line x1="36" y1="386" x2="884" y2="386" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="36" y="404" class="caption">Source: Chetty, Grusky, Hell, Hendren, Manduca &amp; Narang (2017, Science, Vol. 356, pp. 398–406). Driven mainly by growth distribution.</text>
+</svg>

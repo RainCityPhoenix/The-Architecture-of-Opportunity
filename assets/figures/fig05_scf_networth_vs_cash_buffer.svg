@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" width="920" height="490">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.65"/>
+    </pattern>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.28"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0E1A2B" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="dotPattern" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#3B526B" fill-opacity="0.18"/>
+      <circle cx="3" cy="3" r="1.1" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 12.5px; font-style: italic; fill: #3B526B; }
+      .sec { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #0E1A2B; letter-spacing: 0.6px; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 10px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="490" fill="#F7F3EA"/>
+  <rect x="14" y="14" width="892" height="462" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.6"/>
+  <rect x="20" y="20" width="880" height="450" fill="none" stroke="#B8934A" stroke-width="0.9"/>
+  <text x="36" y="48" class="title">Figure 1.3 — 2025 Median Household Net Worth vs. Immediately Accessible Cash (LIQ)</text>
+  <text x="36" y="67" class="subtitle">Federal Reserve Survey of Consumer Finances (constant 2025 dollars; 5 implicates, 999 official bootstrap replicate weights).</text>
+  <line x1="36" y1="78" x2="884" y2="78" stroke="#0E1A2B" stroke-width="1.2"/>
+  <rect x="640" y="90" width="14" height="12" fill="#0E1A2B"/>
+  <text x="660" y="100" class="small">Median Net Worth ($k)</text>
+  <rect x="640" y="108" width="14" height="12" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="660" y="118" class="small">Median Transaction Accounts LIQ ($k)</text>
+  <text x="205" y="156" text-anchor="end" class="lbl-bold">All U.S. Families</text>
+  <rect x="215" y="140" width="241.8" height="15" fill="#0E1A2B"/>
+  <text x="462.8" y="152" class="small" style="font-weight:bold; fill:#0E1A2B;">$215.9k</text>
+  <rect x="215" y="158" width="8.9" height="14" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="229.9" y="169" class="small">LIQ: $7.95k</text>
+  <text x="205" y="204" text-anchor="end" class="lbl-bold">Homeowners</text>
+  <rect x="215" y="188" width="514.0" height="15" fill="#0E1A2B"/>
+  <text x="735.0" y="200" class="small" style="font-weight:bold; fill:#0E1A2B;">$458.9k</text>
+  <rect x="215" y="206" width="16.1" height="14" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="237.1" y="217" class="small">LIQ: $14.35k</text>
+  <text x="205" y="252" text-anchor="end" class="lbl-bold">Renters</text>
+  <rect x="215" y="236" width="11.9" height="15" fill="#0E1A2B"/>
+  <text x="232.9" y="248" class="small" style="font-weight:bold; fill:#0E1A2B;">$10.6k</text>
+  <rect x="215" y="254" width="3.0" height="14" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="224.0" y="265" class="small">LIQ: $1.99k</text>
+  <text x="205" y="300" text-anchor="end" class="lbl-bold">Under Age 35</text>
+  <rect x="215" y="284" width="37.0" height="15" fill="#0E1A2B"/>
+  <text x="258.0" y="296" class="small" style="font-weight:bold; fill:#0E1A2B;">$33.0k</text>
+  <rect x="215" y="302" width="5.3" height="14" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="226.3" y="313" class="small">LIQ: $4.69k</text>
+  <text x="205" y="348" text-anchor="end" class="lbl-bold">Bottom 20% Income</text>
+  <rect x="215" y="332" width="16.1" height="15" fill="#0E1A2B"/>
+  <text x="237.1" y="344" class="small" style="font-weight:bold; fill:#0E1A2B;">$14.4k</text>
+  <rect x="215" y="350" width="3.0" height="14" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="224.0" y="361" class="small">LIQ: $0.68k</text>
+  <text x="205" y="396" text-anchor="end" class="lbl-bold">Top 10% Income (capped bar)</text>
+  <rect x="215" y="380" width="560.0" height="15" fill="#0E1A2B"/>
+  <text x="781.0" y="392" class="small" style="font-weight:bold; fill:#0E1A2B;">$3,669.9k (off-scale)</text>
+  <rect x="215" y="398" width="117.8" height="14" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="338.8" y="409" class="small">LIQ: $105.18k</text>
+  <line x1="215" y1="130" x2="215" y2="430" stroke="#0E1A2B" stroke-width="1.4"/>
+  <line x1="36" y1="448" x2="884" y2="448" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="36" y="464" class="caption">Source: Federal Reserve SCF 2025 (SCFP2025.csv). Limitation: LIQ (checking/savings/money market) excludes marketable stocks/bonds.</text>
+</svg>

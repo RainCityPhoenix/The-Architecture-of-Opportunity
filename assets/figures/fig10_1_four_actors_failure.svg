@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <pattern id="diagHatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#B8934A" fill-opacity="0.32"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#0E1A2B" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="dotPattern" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#3B526B" fill-opacity="0.18"/>
+      <circle cx="4" cy="4" r="1.5" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 12.8px; font-style: italic; fill: #3B526B; }
+      .sec { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: bold; fill: #0E1A2B; letter-spacing: 0.3px; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="460" fill="#F7F3EA"/>
+  <rect x="12" y="12" width="736" height="436" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="18" y="18" width="724" height="424" fill="none" stroke="#B8934A" stroke-width="1.0"/>
+  <text x="32" y="46" class="title">Figure 10.1 — Four Hypothetical Actors Absorbing a Failed Project</text>
+  <text x="32" y="67" class="subtitle">Comparing failure absorption across household savings, personal bankruptcy, VC portfolios, and Chapter 11.</text>
+  <line x1="32" y1="78" x2="728" y2="78" stroke="#0E1A2B" stroke-width="1.4"/>
+  <rect x="32" y="90" width="696" height="28" fill="#0E1A2B"/>
+  <text x="380" y="109" text-anchor="middle" class="lbl-inv" style="fill:#B8934A;">EXPLICITLY HYPOTHETICAL COMPARISON — PROPORTIONAL PROJECT FAILURE</text>
+  <rect x="32" y="124" width="696" height="28" fill="#3B526B"/>
+  <text x="40" y="143" class="lbl-inv" style="font-size:12px;">Actor (Hypothetical)</text>
+  <text x="214" y="143" class="lbl-inv" style="font-size:12px;">Financing</text>
+  <text x="392" y="143" class="lbl-inv" style="font-size:12px;">Immediate Impact</text>
+  <text x="568" y="143" class="lbl-inv" style="font-size:12px;">Path to 2nd Attempt</text>
+  <rect x="32" y="152" width="696" height="62" fill="#EFE9DC" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="40" y="188" class="lbl-bold">1. Ordinary Hourly Worker</text>
+  <text x="214" y="188" class="small">Personal savings / credit cards</text>
+  <text x="392" y="188" class="small">Buffer wiped; rent/credit scar</text>
+  <text x="568" y="188" class="small">Years to rebuild cash &amp; credit</text>
+  <rect x="32" y="214" width="696" height="62" fill="#F7F3EA" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="40" y="250" class="lbl-bold">2. Independent Creator</text>
+  <text x="214" y="250" class="small">Personal cash / &lt;$10k crowdfund</text>
+  <text x="392" y="250" class="small">Personal loss; momentum stalls</text>
+  <text x="568" y="250" class="small">Day-job rebuild; high opp. cost</text>
+  <rect x="32" y="276" width="696" height="62" fill="#EFE9DC" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="40" y="312" class="lbl-bold">3. VC-Backed Founder</text>
+  <text x="214" y="312" class="small">Diversified C-Corp VC equity</text>
+  <text x="392" y="312" class="small">Fund absorbs loss; no pers. debt</text>
+  <text x="568" y="312" class="small">Can launch new firm w/ network</text>
+  <rect x="32" y="338" width="696" height="62" fill="#F7F3EA" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="40" y="374" class="lbl-bold">4. Large Corp / PE Firm</text>
+  <text x="214" y="374" class="small">Corporate / non-recourse debt</text>
+  <text x="392" y="374" class="small">Workers/creditors hurt; Ch. 11</text>
+  <text x="568" y="374" class="small">Reorganizes or deploys new fund</text>
+  <line x1="206" y1="124" x2="206" y2="400" stroke="#D8D1C2" stroke-width="1"/>
+  <line x1="384" y1="124" x2="384" y2="400" stroke="#D8D1C2" stroke-width="1"/>
+  <line x1="560" y1="124" x2="560" y2="400" stroke="#D8D1C2" stroke-width="1"/>
+  <line x1="32" y1="410" x2="728" y2="410" stroke="#D8D1C2" stroke-width="1.1"/>
+  <text x="32" y="426" class="caption">Note: Explicitly hypothetical composite comparison (not specific real individuals or firms).</text>
+  <text x="32" y="442" class="caption">Guardrail: Households have Chapter 7/13 protections; corporate insolvency is painful for equity, workers, and creditors.</text>
+</svg>

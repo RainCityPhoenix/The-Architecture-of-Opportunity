@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="Figure 2.3 — Federal Reserve Governance &amp; Earnings Waterfall">
+
+  <defs>
+    <pattern id="hatchGold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B8934A" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatchSlate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.18"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#3B526B" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchNavy" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0E1A2B" fill-opacity="0.12"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8934A"/>
+    </marker>
+    <style>
+      .t-title { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: bold; fill: #0E1A2B; }
+      .t-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #4A5568; }
+      .t-sec { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: bold; fill: #0E1A2B; }
+      .t-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0E1A2B; }
+      .t-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; fill: #0E1A2B; }
+      .t-muted { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #4A5568; }
+      .t-val { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0E1A2B; }
+      .t-white { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .t-cap { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #4A5568; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="434" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="740" height="414" fill="none" stroke="#D8D1C2" stroke-width="1.5"/>
+  <rect x="10" y="10" width="740" height="6" fill="#0E1A2B"/>
+  <text x="24" y="42" class="t-title">Figure 2.3 — Federal Reserve Governance &amp; Earnings Waterfall</text>
+  <text x="24" y="62" class="t-sub">Statutory hybrid architecture under Sections 4 &amp; 7 of the Federal Reserve Act (12 U.S.C. §§ 282, 289, 302–304)</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#B8934A" stroke-width="1.8"/>
+
+  <!-- Panel A: Section 4 Governance -->
+  <text x="28" y="98" class="t-sec">A. Section 4 Regional Reserve Bank Governance (12 U.S.C. §§ 302–304)</text>
+
+  <rect x="28" y="110" width="214" height="96" rx="5" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.6"/>
+  <rect x="28" y="110" width="214" height="24" rx="5" fill="#0E1A2B"/>
+  <text x="135" y="127" text-anchor="middle" class="t-white">Class A (3 Directors)</text>
+  <text x="38" y="150" class="t-body">Elected by member banks</text>
+  <text x="38" y="168" class="t-body">Represent stockholding banks</text>
+  <text x="38" y="186" class="t-muted">(1-bank, 1-vote by asset tier)</text>
+
+  <rect x="256" y="110" width="214" height="96" rx="5" fill="#FFFFFF" stroke="#3B526B" stroke-width="1.6"/>
+  <rect x="256" y="110" width="214" height="24" rx="5" fill="#3B526B"/>
+  <text x="363" y="127" text-anchor="middle" class="t-white">Class B (3 Directors)</text>
+  <text x="266" y="150" class="t-body">Elected by member banks</text>
+  <text x="266" y="168" class="t-body">Represent public / non-bankers</text>
+  <text x="266" y="186" class="t-muted">(No bank officers/directors)</text>
+
+  <rect x="484" y="110" width="248" height="96" rx="5" fill="#F3EBD8" stroke="#B8934A" stroke-width="2"/>
+  <rect x="484" y="110" width="248" height="24" rx="5" fill="#B8934A"/>
+  <text x="608" y="127" text-anchor="middle" class="t-white">Class C (3 Directors — Public)</text>
+  <text x="494" y="150" class="t-body">Appointed by Board of Governors</text>
+  <text x="494" y="168" class="t-body">Designates Chair &amp; Deputy Chair</text>
+  <text x="494" y="186" class="t-muted">Board of Govs: Presidential + Senate</text>
+
+  <rect x="28" y="216" width="704" height="32" rx="4" fill="#E6EBF1" stroke="#D8D1C2"/>
+  <text x="380" y="237" text-anchor="middle" class="t-body">Statutory distinction: Member-bank stock is non-transferable, carries NO conventional profit control &amp; NO direct FOMC vote.</text>
+
+  <!-- Panel B: Section 7 Earnings Waterfall -->
+  <text x="28" y="276" class="t-sec">B. Section 7 Earnings Waterfall &amp; Deferred Asset Accounting (12 U.S.C. § 289)</text>
+
+  <rect x="28" y="290" width="152" height="84" rx="5" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.6"/>
+  <text x="104" y="313" text-anchor="middle" class="t-lbl">1. Gross Earnings</text>
+  <text x="104" y="333" text-anchor="middle" class="t-body">Portfolio interest</text>
+  <text x="104" y="350" text-anchor="middle" class="t-body">minus reserve</text>
+  <text x="104" y="366" text-anchor="middle" class="t-body">interest &amp; ops</text>
+
+  <line x1="180" y1="332" x2="202" y2="332" stroke="#0E1A2B" stroke-width="2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="206" y="290" width="188" height="84" rx="5" fill="url(#hatchGold)" stroke="#B8934A" stroke-width="1.8"/>
+  <text x="300" y="313" text-anchor="middle" class="t-lbl">2. Statutory Dividends</text>
+  <text x="300" y="332" text-anchor="middle" class="t-body">&lt;=$11.531B (2025): 6%</text>
+  <text x="300" y="349" text-anchor="middle" class="t-body">&gt;$11.531B: min(6%, 10y T)</text>
+  <text x="300" y="365" text-anchor="middle" class="t-muted">(Inflation-indexed Reg I)</text>
+
+  <line x1="394" y1="332" x2="416" y2="332" stroke="#0E1A2B" stroke-width="2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="420" y="290" width="136" height="84" rx="5" fill="#FFFFFF" stroke="#3B526B" stroke-width="1.6"/>
+  <text x="488" y="313" text-anchor="middle" class="t-lbl">3. Surplus Cap</text>
+  <text x="488" y="333" text-anchor="middle" class="t-body">Statutory cap</text>
+  <text x="488" y="350" text-anchor="middle" class="t-body">on Reserve Bank</text>
+  <text x="488" y="366" text-anchor="middle" class="t-body">surplus account</text>
+
+  <line x1="556" y1="332" x2="578" y2="332" stroke="#0E1A2B" stroke-width="2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="582" y="290" width="150" height="84" rx="5" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.6"/>
+  <text x="657" y="313" text-anchor="middle" class="t-white">4. U.S. Treasury</text>
+  <text x="657" y="333" text-anchor="middle" style="font-family:Arial;font-size:12px;fill:#F7F3EA;">Residual remitted</text>
+  <text x="657" y="350" text-anchor="middle" style="font-family:Arial;font-size:12px;fill:#E8D5A3;">OR deferred asset</text>
+  <text x="657" y="366" text-anchor="middle" style="font-family:Arial;font-size:11.5px;fill:#E8D5A3;">when net income &lt; 0</text>
+
+  <line x1="24" y1="388" x2="736" y2="388" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="24" y="404" class="t-cap">Sources: Federal Reserve Act §§ 4 &amp; 7; Board of Governors Combined Financial Statements; Regulation I ($11.234B 2024 / $11.531B 2025).</text>
+  <text x="24" y="421" class="t-cap">Note: Deferred assets track cumulative earnings shortfalls before future Treasury remittances resume; they do not halt monetary operations.</text>
+</svg>

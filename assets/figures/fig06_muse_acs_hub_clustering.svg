@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 475" width="920" height="475">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.65"/>
+    </pattern>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.28"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0E1A2B" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="dotPattern" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#3B526B" fill-opacity="0.18"/>
+      <circle cx="3" cy="3" r="1.1" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 12.5px; font-style: italic; fill: #3B526B; }
+      .sec { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #0E1A2B; letter-spacing: 0.6px; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 10px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="475" fill="#F7F3EA"/>
+  <rect x="14" y="14" width="892" height="447" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.6"/>
+  <rect x="20" y="20" width="880" height="435" fill="none" stroke="#B8934A" stroke-width="0.9"/>
+  <text x="36" y="48" class="title">Figure 8.3 — Musician Geographic Concentration (LQ) &amp; Median Total Earnings (PERNP)</text>
+  <text x="36" y="67" class="subtitle">2019–2023 5-Year U.S. Census ACS PUMS (50 states + DC, 80 SDR replicate weights, 100.0% match to harmonized 2020 PUMAs).</text>
+  <line x1="36" y1="78" x2="884" y2="78" stroke="#0E1A2B" stroke-width="1.2"/>
+  <rect x="615" y="92" width="14" height="12" fill="#0E1A2B"/>
+  <text x="635" y="102" class="small">Location Quotient (LQ; 1.0 = U.S. avg)</text>
+  <rect x="615" y="110" width="14" height="12" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="635" y="120" class="small">Median Total Employment Earnings (PERNP)</text>
+  <text x="225" y="164" text-anchor="end" class="lbl-bold">Nashville Metro Hub</text>
+  <rect x="235" y="146" width="455.2" height="16" fill="#0E1A2B"/>
+  <text x="696.2" y="158" class="small" style="font-weight:bold; fill:#0E1A2B;">LQ = 8.06</text>
+  <rect x="235" y="166" width="454.6" height="15" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="695.6" y="178" class="small">$52,095 median PERNP</text>
+  <text x="225" y="218" text-anchor="end" class="lbl-bold">Los Angeles Metro Hub</text>
+  <rect x="235" y="200" width="156.4" height="16" fill="#0E1A2B"/>
+  <text x="397.4" y="212" class="small" style="font-weight:bold; fill:#0E1A2B;">LQ = 2.77</text>
+  <rect x="235" y="220" width="318.5" height="15" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="559.5" y="232" class="small">$36,500 median PERNP</text>
+  <text x="225" y="272" text-anchor="end" class="lbl-bold">New York Metro Hub</text>
+  <rect x="235" y="254" width="145.1" height="16" fill="#0E1A2B"/>
+  <text x="386.1" y="266" class="small" style="font-weight:bold; fill:#0E1A2B;">LQ = 2.57</text>
+  <rect x="235" y="274" width="355.9" height="15" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="596.9" y="286" class="small">$40,781 median PERNP</text>
+  <text x="225" y="326" text-anchor="end" class="lbl-bold">U.S. National Baseline (2752)</text>
+  <rect x="235" y="308" width="56.5" height="16" fill="#0E1A2B"/>
+  <text x="297.5" y="320" class="small" style="font-weight:bold; fill:#0E1A2B;">LQ = 1.00</text>
+  <rect x="235" y="328" width="189.7" height="15" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="430.7" y="340" class="small">$21,739 median PERNP</text>
+  <text x="225" y="380" text-anchor="end" class="lbl-bold">Low-Density Multi-County PUMAs</text>
+  <rect x="235" y="362" width="36.1" height="16" fill="#0E1A2B"/>
+  <text x="277.1" y="374" class="small" style="font-weight:bold; fill:#0E1A2B;">LQ = 0.64</text>
+  <rect x="235" y="382" width="106.2" height="15" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="347.2" y="394" class="small">$12,171 median PERNP</text>
+  <line x1="235" y1="136" x2="235" y2="415" stroke="#0E1A2B" stroke-width="1.4"/>
+  <line x1="291.5" y1="136" x2="291.5" y2="415" stroke="#B8934A" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="36" y1="433" x2="884" y2="433" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="36" y="449" class="caption">Source: Census ACS 2023 5-Yr PUMS. Limitations: PERNP = total earnings across all jobs; multi-county PUMAs ≠ strictly rural; N&lt;30 suppressed.</text>
+</svg>

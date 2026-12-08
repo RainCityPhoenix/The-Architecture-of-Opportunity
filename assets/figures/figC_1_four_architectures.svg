@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 498" width="760" height="498" role="img" aria-label="Figure C.1 — Four Architectures, One Building">
+
+  <defs>
+    <pattern id="hatchGold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B8934A" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatchSlate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.18"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#3B526B" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchNavy" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0E1A2B" fill-opacity="0.12"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8934A"/>
+    </marker>
+    <style>
+      .t-title { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: bold; fill: #0E1A2B; }
+      .t-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #4A5568; }
+      .t-sec { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: bold; fill: #0E1A2B; }
+      .t-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0E1A2B; }
+      .t-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; fill: #0E1A2B; }
+      .t-muted { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #4A5568; }
+      .t-val { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0E1A2B; }
+      .t-white { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .t-cap { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #4A5568; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="498" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="740" height="478" fill="none" stroke="#D8D1C2" stroke-width="1.5"/>
+  <rect x="10" y="10" width="740" height="6" fill="#0E1A2B"/>
+  <text x="24" y="42" class="t-title">Figure C.1 — Four Architectures, One Building</text>
+  <text x="24" y="62" class="t-sub">Power, Time, Talent, and Tomorrow supporting Human Potential on a foundation of Knowledge, Evidence, and Balance</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#B8934A" stroke-width="1.8"/>
+
+  <!-- Pediment / Roof: Purpose = Human Potential -->
+  <polygon points="380,88 52,162 708,162" fill="#0E1A2B" stroke="#B8934A" stroke-width="2.5"/>
+  <polygon points="380,100 94,154 666,154" fill="none" stroke="#B8934A" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="380" y="135" text-anchor="middle" style="font-family:Georgia,serif;font-size:19px;font-weight:bold;fill:#F7F3EA;letter-spacing:1.5px;">HUMAN POTENTIAL</text>
+  <text x="380" y="152" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;fill:#E8D5A3;">The Purpose of the Structure — Life Not Simply Ruled by Numbers</text>
+
+  <!-- Entablature / Architrave -->
+  <rect x="44" y="162" width="672" height="24" fill="#B8934A" stroke="#0E1A2B" stroke-width="1.5"/>
+  <text x="380" y="179" text-anchor="middle" style="font-family:Georgia,serif;font-size:12.5px;font-weight:bold;fill:#0E1A2B;letter-spacing:1px;">THE ARCHITECTURE OF OPPORTUNITY</text>
+
+  <!-- Four Supporting Pillars -->
+  <!-- Pillar 1: POWER -->
+  <rect x="62" y="186" width="142" height="14" fill="#3B526B" stroke="#0E1A2B"/>
+  <rect x="70" y="200" width="126" height="170" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="70" y="200" width="126" height="30" fill="#E6EBF1"/>
+  <text x="133" y="220" text-anchor="middle" class="t-sec">I. POWER</text>
+  <text x="133" y="248" text-anchor="middle" class="t-body">Rules &amp; Law</text>
+  <text x="133" y="268" text-anchor="middle" class="t-body">Capital Pipelines</text>
+  <text x="133" y="288" text-anchor="middle" class="t-body">Distribution</text>
+  <text x="133" y="308" text-anchor="middle" class="t-body">Bottlenecks</text>
+  <text x="133" y="336" text-anchor="middle" class="t-muted">12 Dimensions /</text>
+  <text x="133" y="352" text-anchor="middle" class="t-muted">5 Control Layers</text>
+  <rect x="62" y="370" width="142" height="14" fill="#3B526B" stroke="#0E1A2B"/>
+
+  <!-- Pillar 2: TIME -->
+  <rect x="226" y="186" width="142" height="14" fill="#3B526B" stroke="#0E1A2B"/>
+  <rect x="234" y="200" width="126" height="170" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="234" y="200" width="126" height="30" fill="#E6EBF1"/>
+  <text x="297" y="220" text-anchor="middle" class="t-sec">II. TIME</text>
+  <text x="297" y="248" text-anchor="middle" class="t-body">Time Mechanic</text>
+  <text x="297" y="268" text-anchor="middle" class="t-body">Cash Buffers</text>
+  <text x="297" y="288" text-anchor="middle" class="t-body">Moving Goalpost</text>
+  <text x="297" y="308" text-anchor="middle" class="t-body">AI Scenarios</text>
+  <text x="297" y="336" text-anchor="middle" class="t-muted">7 Time Dimensions</text>
+  <text x="297" y="352" text-anchor="middle" class="t-muted">&amp; SCF/SIPP Data</text>
+  <rect x="226" y="370" width="142" height="14" fill="#3B526B" stroke="#0E1A2B"/>
+
+  <!-- Pillar 3: TALENT -->
+  <rect x="390" y="186" width="142" height="14" fill="#3B526B" stroke="#0E1A2B"/>
+  <rect x="398" y="200" width="126" height="170" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="398" y="200" width="126" height="30" fill="#E6EBF1"/>
+  <text x="461" y="220" text-anchor="middle" class="t-sec">III. TALENT</text>
+  <text x="461" y="248" text-anchor="middle" class="t-body">Latent Ability</text>
+  <text x="461" y="268" text-anchor="middle" class="t-body">Visibility Engine</text>
+  <text x="461" y="288" text-anchor="middle" class="t-body">Second Chances</text>
+  <text x="461" y="308" text-anchor="middle" class="t-body">Risk-Sharing</text>
+  <text x="461" y="336" text-anchor="middle" class="t-muted">10 Conversion</text>
+  <text x="461" y="352" text-anchor="middle" class="t-muted">Stages (MUSE)</text>
+  <rect x="390" y="370" width="142" height="14" fill="#3B526B" stroke="#0E1A2B"/>
+
+  <!-- Pillar 4: TOMORROW -->
+  <rect x="554" y="186" width="142" height="14" fill="#3B526B" stroke="#0E1A2B"/>
+  <rect x="562" y="200" width="126" height="170" fill="#F3EBD8" stroke="#B8934A" stroke-width="2"/>
+  <rect x="562" y="200" width="126" height="30" fill="#B8934A"/>
+  <text x="625" y="220" text-anchor="middle" class="t-white">IV. TOMORROW</text>
+  <text x="625" y="248" text-anchor="middle" class="t-body">12 Interventions</text>
+  <text x="625" y="268" text-anchor="middle" class="t-body">Human Autonomy</text>
+  <text x="625" y="288" text-anchor="middle" class="t-body">Shared Gains</text>
+  <text x="625" y="308" text-anchor="middle" class="t-body">Creative Freedom</text>
+  <text x="625" y="336" text-anchor="middle" class="t-muted">Evidence-Bounded</text>
+  <text x="625" y="352" text-anchor="middle" class="t-muted">Reform Choices</text>
+  <rect x="554" y="370" width="142" height="14" fill="#3B526B" stroke="#0E1A2B"/>
+
+  <!-- Stepped Architectural Foundation: Knowledge, Evidence, Balance -->
+  <rect x="44" y="384" width="672" height="28" fill="#3B526B" stroke="#0E1A2B" stroke-width="1.5"/>
+  <text x="380" y="403" text-anchor="middle" style="font-family:Georgia,serif;font-size:13.5px;font-weight:bold;fill:#F7F3EA;letter-spacing:2px;">KNOWLEDGE   ·   EVIDENCE   ·   BALANCE</text>
+  <rect x="28" y="412" width="704" height="28" fill="#0E1A2B"/>
+  <text x="380" y="431" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:12px;fill:#E8D5A3;">Foundation: Documented Findings  |  Transparent Organizing Frameworks  |  Testable Hypotheses</text>
+
+  <line x1="24" y1="452" x2="736" y2="452" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="24" y="468" class="t-cap">Source: ORION Synthesis (Stages 1–39). Capstone visual architecture integrating Parts I–IV of The Architecture of Opportunity.</text>
+  <text x="24" y="485" class="t-cap">Epistemic boundary: Organizing conceptual architecture; separates empirical findings from ethical principles and testable hypotheses.</text>
+</svg>

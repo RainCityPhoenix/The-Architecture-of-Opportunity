@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 445" width="920" height="445">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.6"/>
+    </pattern>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.30"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dotPattern" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.16"/>
+      <circle cx="3.5" cy="3.5" r="1.3" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #3B526B; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="445" fill="#F7F3EA"/>
+  <rect x="14" y="14" width="892" height="417" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.6"/>
+  <rect x="20" y="20" width="880" height="405" fill="none" stroke="#B8934A" stroke-width="0.9"/>
+  <text x="36" y="48" class="title">Figure 7.1 — The Bifurcated Household Budget (BLS Consumer Expenditure Shares, 1972–2025)</text>
+  <text x="36" y="68" class="subtitle">Repeated cross-sectional share of mean total annual expenditure ($81,905 in 2025; 5-category total $59,968).</text>
+  <line x1="36" y1="80" x2="884" y2="80" stroke="#0E1A2B" stroke-width="1.2"/>
+  <rect x="610" y="92" width="16" height="14" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="634" y="103" class="small">Earlier Baseline (1972–73 / 1984)</text>
+  <rect x="610" y="112" width="16" height="14" fill="#0E1A2B"/>
+  <text x="634" y="123" class="small">2025 BLS CE Share (% of Total)</text>
+  <text x="275" y="170" text-anchor="end" class="lbl-bold">Food (1972–73 -&gt; 2025)</text>
+  <text x="275" y="188" text-anchor="end" class="small">IMPROVED (-6.8 pp)</text>
+  <rect x="285" y="154" width="212.8" height="20" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="505.9" y="169" class="lbl">19.8%</text>
+  <rect x="285" y="178" width="139.8" height="20" fill="#0E1A2B"/>
+  <text x="432.8" y="193" class="lbl-bold">13.0%</text>
+  <text x="275" y="246" text-anchor="end" class="lbl-bold">Housing (1984 -&gt; 2025)</text>
+  <text x="275" y="264" text-anchor="end" class="small">EXPANDED (+3.8 pp)</text>
+  <rect x="285" y="230" width="323.6" height="20" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="616.6" y="245" class="lbl">30.1%</text>
+  <rect x="285" y="254" width="364.4" height="20" fill="#0E1A2B"/>
+  <text x="657.4" y="269" class="lbl-bold">33.9%</text>
+  <text x="275" y="322" text-anchor="end" class="lbl-bold">Out-of-Pocket Healthcare (1984 -&gt; 2025)</text>
+  <text x="275" y="340" text-anchor="end" class="small">EXPANDED (+3.1 pp)</text>
+  <rect x="285" y="306" width="51.6" height="20" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="344.6" y="321" class="lbl">4.8%</text>
+  <rect x="285" y="330" width="84.9" height="20" fill="#0E1A2B"/>
+  <text x="377.9" y="345" class="lbl-bold">7.9%</text>
+  <line x1="285" y1="142" x2="285" y2="380" stroke="#0E1A2B" stroke-width="1.4"/>
+  <line x1="36" y1="401" x2="884" y2="401" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="36" y="419" class="caption">Source: BLS CE 1972–2025. Limitations: Repeated cross-sections (not panel); observed averages exceed subsistence; quality changed.</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 418" width="760" height="418" role="img" aria-label="Figure 3.4 — Music Copyright Split &amp; Royalty ABS Securitization">
+
+  <defs>
+    <pattern id="hatchGold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B8934A" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatchSlate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.18"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#3B526B" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchNavy" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0E1A2B" fill-opacity="0.12"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8934A"/>
+    </marker>
+    <style>
+      .t-title { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: bold; fill: #0E1A2B; }
+      .t-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #4A5568; }
+      .t-sec { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: bold; fill: #0E1A2B; }
+      .t-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0E1A2B; }
+      .t-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; fill: #0E1A2B; }
+      .t-muted { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #4A5568; }
+      .t-val { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0E1A2B; }
+      .t-white { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .t-cap { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #4A5568; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="418" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="740" height="398" fill="none" stroke="#D8D1C2" stroke-width="1.5"/>
+  <rect x="10" y="10" width="740" height="6" fill="#0E1A2B"/>
+  <text x="24" y="42" class="t-title">Figure 3.4 — Music Copyright Split &amp; Royalty ABS Securitization</text>
+  <text x="24" y="62" class="t-sub">How institutional capital pools mature song catalogs into billion-dollar bonds—contrasted with new-artist financing</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#B8934A" stroke-width="1.8"/>
+
+  <!-- Left: Dual Copyright Split -->
+  <rect x="26" y="92" width="186" height="178" rx="6" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="26" y="92" width="186" height="28" rx="6" fill="#0E1A2B"/>
+  <text x="119" y="111" text-anchor="middle" class="t-white">1. Two Copyrights</text>
+  <rect x="38" y="132" width="162" height="56" rx="4" fill="#E6EBF1" stroke="#3B526B"/>
+  <text x="119" y="153" text-anchor="middle" class="t-lbl">Composition</text>
+  <text x="119" y="171" text-anchor="middle" class="t-body">Melody &amp; lyrics</text>
+  <text x="119" y="184" text-anchor="middle" class="t-muted">(Writers / Publishers)</text>
+  <rect x="38" y="198" width="162" height="58" rx="4" fill="url(#hatchGold)" stroke="#B8934A"/>
+  <text x="119" y="219" text-anchor="middle" class="t-lbl">Sound Recording</text>
+  <text x="119" y="237" text-anchor="middle" class="t-body">Master audio track</text>
+  <text x="119" y="251" text-anchor="middle" class="t-muted">(Labels / Indie Artists)</text>
+
+  <line x1="212" y1="181" x2="244" y2="181" stroke="#0E1A2B" stroke-width="2.2" marker-end="url(#arrowNavy)"/>
+
+  <!-- Middle: Streaming Cash Flow & Catalog Buyouts -->
+  <rect x="248" y="92" width="222" height="178" rx="6" fill="#FFFFFF" stroke="#3B526B" stroke-width="1.8"/>
+  <rect x="248" y="92" width="222" height="28" rx="6" fill="#3B526B"/>
+  <text x="359" y="111" text-anchor="middle" class="t-white">2. Institutional Pooling</text>
+  <text x="260" y="142" class="t-body">• Predictable monthly streaming</text>
+  <text x="270" y="159" class="t-body">royalties act like bond coupons</text>
+  <line x1="260" y1="173" x2="456" y2="173" stroke="#D8D1C2"/>
+  <text x="260" y="194" class="t-lbl">Catalog Buyout Benchmark:</text>
+  <text x="260" y="214" class="t-val">Blackstone / Hipgnosis</text>
+  <text x="260" y="233" class="t-body">$1.57B acquisition (July 2024)</text>
+  <text x="260" y="253" class="t-muted">Long-duration institutional capital</text>
+
+  <line x1="470" y1="181" x2="502" y2="181" stroke="#0E1A2B" stroke-width="2.2" marker-end="url(#arrowNavy)"/>
+
+  <!-- Right: Royalty ABS -->
+  <rect x="506" y="92" width="228" height="178" rx="6" fill="#F3EBD8" stroke="#B8934A" stroke-width="2"/>
+  <rect x="506" y="92" width="228" height="28" rx="6" fill="#B8934A"/>
+  <text x="620" y="111" text-anchor="middle" class="t-white">3. Royalty ABS Bonds</text>
+  <text x="518" y="142" class="t-val">Concord Music ABS</text>
+  <text x="518" y="160" class="t-body">$1.765B senior notes backed</text>
+  <text x="518" y="177" class="t-body">by &gt;1.3 million copyrights</text>
+  <line x1="518" y1="191" x2="720" y2="191" stroke="#B8934A"/>
+  <text x="518" y="212" class="t-val">Kobalt Catalog ABS</text>
+  <text x="518" y="230" class="t-body">$410M royalty securitization</text>
+  <text x="518" y="252" class="t-muted">Rated institutional debt scale</text>
+
+  <!-- Contrast Strip: New Artist Financing -->
+  <rect x="26" y="286" width="708" height="72" rx="6" fill="#0E1A2B"/>
+  <text x="42" y="310" class="t-white">Contrast — New-Artist Project Financing (UK CMA 2022 Audit):</text>
+  <text x="42" y="331" style="font-family:'Segoe UI',Arial,sans-serif;font-size:12.5px;fill:#F7F3EA;">Major-label advances absorb write-offs if albums flop (non-recourse, contract-dependent) in exchange for rights &amp; ~23.3% avg</text>
+  <text x="42" y="348" style="font-family:'Segoe UI',Arial,sans-serif;font-size:12.5px;fill:#E8D5A3;">new-artist royalty share; unbacked indie artists cannot issue ABS bonds and self-finance from fragile household savings.</text>
+
+  <line x1="24" y1="372" x2="736" y2="372" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="24" y="388" class="t-cap">Sources: Blackstone/Hipgnosis (July 2024); Concord ($1.765B ABS); Kobalt ($410M ABS); UK CMA Music &amp; Streaming Final Report (Nov. 2022).</text>
+  <text x="24" y="405" class="t-cap">Note: Securitization applies primarily to seasoned, diversified catalogs with predictable streams, not unproven debut releases.</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 448" width="760" height="448" role="img" aria-label="Figure 4.4 — Government Restrictions vs. Private Algorithmic Distribution">
+
+  <defs>
+    <pattern id="hatchGold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B8934A" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatchSlate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.18"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#3B526B" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchNavy" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0E1A2B" fill-opacity="0.12"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8934A"/>
+    </marker>
+    <style>
+      .t-title { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: bold; fill: #0E1A2B; }
+      .t-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #4A5568; }
+      .t-sec { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: bold; fill: #0E1A2B; }
+      .t-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0E1A2B; }
+      .t-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; fill: #0E1A2B; }
+      .t-muted { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #4A5568; }
+      .t-val { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0E1A2B; }
+      .t-white { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .t-cap { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #4A5568; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="448" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="740" height="428" fill="none" stroke="#D8D1C2" stroke-width="1.5"/>
+  <rect x="10" y="10" width="740" height="6" fill="#0E1A2B"/>
+  <text x="24" y="42" class="t-title">Figure 4.4 — Government Restrictions vs. Private Algorithmic Distribution</text>
+  <text x="24" y="62" class="t-sub">Maintaining strict legal distinction between First Amendment state action and commercial platform curation</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#B8934A" stroke-width="1.8"/>
+
+  <!-- Left Column: State Action -->
+  <rect x="26" y="92" width="342" height="252" rx="6" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="2"/>
+  <rect x="26" y="92" width="342" height="32" rx="6" fill="#0E1A2B"/>
+  <text x="197" y="113" text-anchor="middle" class="t-white">A. Government State Action</text>
+
+  <text x="40" y="146" class="t-lbl">Constitutional &amp; Statutory Regime</text>
+  <text x="40" y="166" class="t-body">• Governed directly by First Amendment</text>
+  <text x="40" y="184" class="t-body">• Enforced through public law &amp; courts</text>
+
+  <line x1="40" y1="198" x2="354" y2="198" stroke="#D8D1C2"/>
+  <text x="40" y="218" class="t-lbl">Documented Historical Milestones:</text>
+  <text x="40" y="238" class="t-body">• <tspan font-style="italic">Burleson</tspan> (1921): 2nd-class mail revoked</text>
+  <text x="40" y="256" class="t-body">• <tspan font-style="italic">Hannegan</tspan> (1946) &amp; <tspan font-style="italic">Lamont</tspan> (1965):</text>
+  <text x="50" y="273" class="t-body">Supreme Court limits postal censorship</text>
+  <text x="40" y="291" class="t-body">• <tspan font-style="italic">AP v. U.S.</tspan> (1945): Antitrust bars wire cartels</text>
+  <text x="40" y="309" class="t-body">• 47 U.S.C. § 606(c)/(d): Emergency powers</text>
+  <text x="40" y="332" class="t-muted">Legal test: State coercion or statutory bar</text>
+
+  <!-- Right Column: Private Platform Distribution -->
+  <rect x="392" y="92" width="342" height="252" rx="6" fill="#FFFFFF" stroke="#B8934A" stroke-width="2"/>
+  <rect x="392" y="92" width="342" height="32" rx="6" fill="#B8934A"/>
+  <text x="563" y="113" text-anchor="middle" class="t-white">B. Private Commercial Distribution</text>
+
+  <text x="406" y="146" class="t-lbl">Contractual &amp; Algorithmic Regime</text>
+  <text x="406" y="166" class="t-body">• Legally distinct from state censorship</text>
+  <text x="406" y="184" class="t-body">• Governed by terms, rankings &amp; antitrust</text>
+
+  <line x1="406" y1="198" x2="720" y2="198" stroke="#D8D1C2"/>
+  <text x="406" y="218" class="t-lbl">Documented Empirical Mechanisms:</text>
+  <text x="406" y="238" class="t-body">• Editorial playlists: causal stream lifts</text>
+  <text x="416" y="255" class="t-body">(Aguiar &amp; Waldfogel 2021, Spotify IV)</text>
+  <text x="406" y="273" class="t-body">• Social-proof herding amplifies inequality</text>
+  <text x="416" y="290" class="t-body">(Salganik et al. 2006; Muchnik et al. 2013)</text>
+  <text x="406" y="308" class="t-body">• Visual cues override audio (Tsay 2013)</text>
+  <text x="406" y="332" class="t-muted">Economic effect: Reach ≠ formal upload right</text>
+
+  <!-- Shared Bottom Principle -->
+  <rect x="26" y="356" width="708" height="36" rx="5" fill="#E6EBF1" stroke="#3B526B"/>
+  <text x="380" y="379" text-anchor="middle" class="t-lbl">Shared Economic Principle: The formal right to publish or upload does not guarantee practical access to an audience.</text>
+
+  <line x1="24" y1="402" x2="736" y2="402" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="24" y="418" class="t-cap">Sources: Burleson (1921); Hannegan (1946); Lamont (1965); AP v. U.S. (1945); Salganik et al. (2006); Aguiar &amp; Waldfogel (2021); Tsay (2013).</text>
+  <text x="24" y="435" class="t-cap">Boundary: Private moderation and ranking are not constitutional censorship absent unlawful government coercion.</text>
+</svg>

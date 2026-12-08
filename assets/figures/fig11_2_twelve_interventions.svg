@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 566" width="760" height="566" role="img" aria-label="Figure 11.2 — Twelve Evidence-Based Interventions">
+
+  <defs>
+    <pattern id="hatchGold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B8934A" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatchSlate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.18"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#3B526B" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchNavy" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0E1A2B" fill-opacity="0.12"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8934A"/>
+    </marker>
+    <style>
+      .t-title { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: bold; fill: #0E1A2B; }
+      .t-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #4A5568; }
+      .t-sec { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: bold; fill: #0E1A2B; }
+      .t-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0E1A2B; }
+      .t-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; fill: #0E1A2B; }
+      .t-muted { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #4A5568; }
+      .t-val { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0E1A2B; }
+      .t-white { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .t-cap { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #4A5568; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="566" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="740" height="546" fill="none" stroke="#D8D1C2" stroke-width="1.5"/>
+  <rect x="10" y="10" width="740" height="6" fill="#0E1A2B"/>
+  <text x="24" y="42" class="t-title">Figure 11.2 — Twelve Evidence-Based Interventions</text>
+  <text x="24" y="62" class="t-sub">Separating causal RCT/quasi-experimental evidence from observational cases—and recording every counterexample</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#B8934A" stroke-width="1.8"/>
+  <rect x="24" y="84" width="712" height="26" fill="#0E1A2B"/>
+  <text x="34" y="102" class="t-white">Intervention</text>
+  <text x="272" y="102" class="t-white">Evidence Tier</text>
+  <text x="382" y="102" class="t-white">Documented Effect &amp; Key Counterexample / Limit</text>
+  <rect x="24" y="112" width="712" height="33" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="133" class="t-lbl" style="font-size:12.5px;">1. Predictable Work Schedules</text>
+  <rect x="268" y="118" width="102" height="21" rx="3" fill="#0E1A2B"/>
+  <text x="319" y="132" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Causal RCT</text>
+  <text x="382" y="133" class="t-body" style="font-size:12px;">+5.1% prod., +3.3% sales (Gap); rigid mandates risk hour cuts</text>
+  <rect x="24" y="145" width="712" height="33" fill="#E6EBF1" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="166" class="t-lbl" style="font-size:12.5px;">2. Accessible Quality Childcare</text>
+  <rect x="268" y="151" width="102" height="21" rx="3" fill="#0E1A2B"/>
+  <text x="319" y="165" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Quasi-Exp.</text>
+  <text x="382" y="166" class="t-body" style="font-size:12px;">Raises maternal work; Quebec $5/day diluted quality</text>
+  <rect x="24" y="178" width="712" height="33" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="199" class="t-lbl" style="font-size:12.5px;">3. Sidecar Emergency Savings</text>
+  <rect x="268" y="184" width="102" height="21" rx="3" fill="#B8934A"/>
+  <text x="319" y="198" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">RCT / Obs.</text>
+  <text x="382" y="199" class="t-body" style="font-size:12px;">Raises balances; cash-only (OpenResearch) ≠ job-quality lift</text>
+  <rect x="24" y="211" width="712" height="33" fill="#E6EBF1" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="232" class="t-lbl" style="font-size:12.5px;">4. Housing Supply &amp; Eviction Aid</text>
+  <rect x="268" y="217" width="102" height="21" rx="3" fill="#0E1A2B"/>
+  <text x="319" y="231" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Judge-IV / QE</text>
+  <text x="382" y="232" class="t-body" style="font-size:12px;">Eviction causes earnings loss (Collinson); zoning filters slowly</text>
+  <rect x="24" y="244" width="712" height="33" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="265" class="t-lbl" style="font-size:12.5px;">5. Sectoral Vocational Training</text>
+  <rect x="268" y="250" width="102" height="21" rx="3" fill="#0E1A2B"/>
+  <text x="319" y="264" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Causal RCT</text>
+  <text x="382" y="265" class="t-body" style="font-size:12px;">+12% to +34% earnings (WorkAdvance); high cost &amp; screening</text>
+  <rect x="24" y="277" width="712" height="33" fill="#E6EBF1" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="298" class="t-lbl" style="font-size:12.5px;">6. Mobility &amp; Regional Hubs</text>
+  <rect x="268" y="283" width="102" height="21" rx="3" fill="#0E1A2B"/>
+  <text x="319" y="297" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Causal RCT</text>
+  <text x="382" y="298" class="t-body" style="font-size:12px;">MTO +31% earnings (&lt;13); null/negative for teens (13+)</text>
+  <rect x="24" y="310" width="712" height="33" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="331" class="t-lbl" style="font-size:12.5px;">7. Digital &amp; Admin Simplification</text>
+  <rect x="268" y="316" width="102" height="21" rx="3" fill="#0E1A2B"/>
+  <text x="319" y="330" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Field RCTs</text>
+  <text x="382" y="331" class="t-body" style="font-size:12px;">Raises FAFSA/benefit take-up; automation needs human help</text>
+  <rect x="24" y="343" width="712" height="33" fill="#E6EBF1" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="364" class="t-lbl" style="font-size:12.5px;">8. Distribution &amp; Audit Standards</text>
+  <rect x="268" y="349" width="102" height="21" rx="3" fill="#B8934A"/>
+  <text x="319" y="363" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Exp. / Law</text>
+  <text x="382" y="364" class="t-body" style="font-size:12px;">EU DSA researcher access; GDPR compliance burdens small firms</text>
+  <rect x="24" y="376" width="712" height="33" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="397" class="t-lbl" style="font-size:12.5px;">9. Competition &amp; Non-Competes</text>
+  <rect x="268" y="382" width="102" height="21" rx="3" fill="#0E1A2B"/>
+  <text x="319" y="396" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Quasi-Exp.</text>
+  <text x="382" y="397" class="t-body" style="font-size:12px;">Hawaii ban +11% mobility, +4% wages; Ryan LLC struck FTC rule</text>
+  <rect x="24" y="409" width="712" height="33" fill="#E6EBF1" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="430" class="t-lbl" style="font-size:12.5px;">10. Alternative Creator Financing</text>
+  <rect x="268" y="415" width="102" height="21" rx="3" fill="#B8934A"/>
+  <text x="319" y="429" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Observational</text>
+  <text x="382" y="430" class="t-body" style="font-size:12px;">Bandcamp ~82%; Kickstarter 46–56% fail; Resonate closed 2024</text>
+  <rect x="24" y="442" width="712" height="33" fill="#FFFFFF" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="463" class="t-lbl" style="font-size:12.5px;">11. Public–Private Transparency</text>
+  <rect x="268" y="448" width="102" height="21" rx="3" fill="#B8934A"/>
+  <text x="319" y="462" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Audit / Law</text>
+  <text x="382" y="463" class="t-body" style="font-size:12px;">Modernized Form N-PX; procurement &amp; Proc. 11002 oversight</text>
+  <rect x="24" y="475" width="712" height="33" fill="#E6EBF1" stroke="#D8D1C2" stroke-width="0.8"/>
+  <text x="34" y="496" class="t-lbl" style="font-size:12.5px;">12. Portable UI / Second Chances</text>
+  <rect x="268" y="481" width="102" height="21" rx="3" fill="#0E1A2B"/>
+  <text x="319" y="495" text-anchor="middle" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">Quasi-Exp.</text>
+  <text x="382" y="496" class="t-body" style="font-size:12px;">France PARE/ARE +25% startups; U.S. creator UI pilots needed</text>
+  <line x1="24" y1="520" x2="736" y2="520" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="24" y="536" class="t-cap">Sources: Kesavan (2022); Baker et al. (2008); Vivalt et al. (2024); Collinson (2024); Chetty et al. (2016); Balasubramanian (2022); Hombert (2020).</text>
+  <text x="24" y="553" class="t-cap">Epistemic boundary: Navy badges denote causal RCT/IV/quasi-experimental evidence; gold badges denote observational or statutory cases.</text>
+</svg>

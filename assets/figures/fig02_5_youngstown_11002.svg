@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="760" height="452" role="img" aria-label="Figure 2.5 — Executive Authority &amp; Statutory Boundaries">
+
+  <defs>
+    <pattern id="hatchGold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B8934A" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatchSlate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.18"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#3B526B" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchNavy" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0E1A2B" fill-opacity="0.12"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8934A"/>
+    </marker>
+    <style>
+      .t-title { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: bold; fill: #0E1A2B; }
+      .t-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #4A5568; }
+      .t-sec { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: bold; fill: #0E1A2B; }
+      .t-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0E1A2B; }
+      .t-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; fill: #0E1A2B; }
+      .t-muted { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #4A5568; }
+      .t-val { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0E1A2B; }
+      .t-white { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .t-cap { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #4A5568; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="452" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="740" height="432" fill="none" stroke="#D8D1C2" stroke-width="1.5"/>
+  <rect x="10" y="10" width="740" height="6" fill="#0E1A2B"/>
+  <text x="24" y="42" class="t-title">Figure 2.5 — Executive Authority &amp; Statutory Boundaries</text>
+  <text x="24" y="62" class="t-sub">Justice Jackson&#x27;s Youngstown tripartite framework (1952) applied to emergency powers and Proclamation 11002 (2026)</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#B8934A" stroke-width="1.8"/>
+
+  <!-- Three Youngstown Zones -->
+  <rect x="28" y="92" width="222" height="162" rx="6" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="2"/>
+  <rect x="28" y="92" width="222" height="30" rx="6" fill="#0E1A2B"/>
+  <text x="139" y="112" text-anchor="middle" class="t-white">Zone 1: Maximum Power</text>
+  <text x="40" y="142" class="t-lbl">Congressional Authorization</text>
+  <text x="40" y="162" class="t-body">President acts with express or</text>
+  <text x="40" y="179" class="t-body">implied statutory delegation.</text>
+  <text x="40" y="204" class="t-muted">Examples: 1917 USRA, 1918</text>
+  <text x="40" y="220" class="t-muted">40 Stat. 904, DPA Title I/III,</text>
+  <text x="40" y="236" class="t-muted">Section 232 trade authority.</text>
+
+  <rect x="269" y="92" width="222" height="162" rx="6" fill="url(#hatchGold)" stroke="#B8934A" stroke-width="2"/>
+  <rect x="269" y="92" width="222" height="30" rx="6" fill="#B8934A"/>
+  <text x="380" y="112" text-anchor="middle" class="t-white">Zone 2: Zone of Twilight</text>
+  <text x="281" y="142" class="t-lbl">Congressional Silence</text>
+  <text x="281" y="162" class="t-body">Concurrent authority or</text>
+  <text x="281" y="179" class="t-body">uncertain distribution.</text>
+  <text x="281" y="204" class="t-muted">Depends on practical</text>
+  <text x="281" y="220" class="t-muted">imperatives &amp; congressional</text>
+  <text x="281" y="236" class="t-muted">acquiescence over time.</text>
+
+  <rect x="510" y="92" width="222" height="162" rx="6" fill="url(#hatchSlate)" stroke="#3B526B" stroke-width="2" stroke-dasharray="6,3"/>
+  <rect x="510" y="92" width="222" height="30" rx="6" fill="#3B526B"/>
+  <text x="621" y="112" text-anchor="middle" class="t-white">Zone 3: Lowest Ebb</text>
+  <text x="522" y="142" class="t-lbl">Contrary to Congress</text>
+  <text x="522" y="162" class="t-body">Measures incompatible with</text>
+  <text x="522" y="179" class="t-body">expressed will of Congress.</text>
+  <text x="522" y="204" class="t-muted">Example: Truman's 1952</text>
+  <text x="522" y="220" class="t-muted">steel mill seizure struck down</text>
+  <text x="522" y="236" class="t-muted">in Youngstown (343 U.S. 579).</text>
+
+  <!-- Contemporary Case Box: Nvidia & Proclamation 11002 -->
+  <rect x="28" y="272" width="704" height="122" rx="6" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="28" y="272" width="8" height="122" fill="#B8934A"/>
+  <text x="50" y="296" class="t-sec">2025–2026 Case Study: Nvidia Export Licensing &amp; Proclamation 11002</text>
+  <text x="50" y="318" class="t-body">• <tspan font-weight="bold">H20 Revenue-Share Talks (2025):</tspan> Huang Dec. 1, 2026 testimony (p. 234): 50% demand → 15% counter → 25% negotiated;</text>
+  <text x="62" y="335" class="t-body">mid-2026 Form 10-Q reported <tspan font-weight="bold">no payments made</tspan> under H20 arrangement due to minimal shipments.</text>
+  <text x="50" y="356" class="t-body">• <tspan font-weight="bold">Proclamation 11002 (Jan. 14, 2026):</tspan> 25% Section 232 <tspan font-style="italic">ad valorem</tspan> import tariff on customs value (into Treasury) + BIS licensing.</text>
+  <text x="50" y="377" class="t-muted">• <tspan font-weight="bold">Unresolved CRS Legal Questions:</tspan> Constitutional Export Clause (Art. I § 9 cl. 5) &amp; ECRA fee bar (50 U.S.C. § 4815(c)).</text>
+
+  <line x1="24" y1="406" x2="736" y2="406" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="24" y="422" class="t-cap">Sources: Youngstown, 343 U.S. 579 (1952); INS v. Chadha (1983); NEA 50 U.S.C. § 1622; House Transcript (Dec. 4, 2026); Proc. 11002; CRS.</text>
+  <text x="24" y="439" class="t-cap">Epistemic boundary: CRS constitutional and ECRA statutory questions remain legally unresolved, not adjudicated court holdings.</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" height="412" role="img" aria-label="Figure 2.2 — Policy Authorship &amp; Legislative Capacity Flow">
+
+  <defs>
+    <pattern id="hatchGold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.22"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#B8934A" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="hatchSlate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.18"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#3B526B" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchNavy" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#0E1A2B" fill-opacity="0.12"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8934A"/>
+    </marker>
+    <style>
+      .t-title { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: bold; fill: #0E1A2B; }
+      .t-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #4A5568; }
+      .t-sec { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: bold; fill: #0E1A2B; }
+      .t-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #0E1A2B; }
+      .t-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; fill: #0E1A2B; }
+      .t-muted { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #4A5568; }
+      .t-val { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0E1A2B; }
+      .t-white { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .t-cap { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #4A5568; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="412" fill="#F7F3EA"/>
+  <rect x="10" y="10" width="740" height="392" fill="none" stroke="#D8D1C2" stroke-width="1.5"/>
+  <rect x="10" y="10" width="740" height="6" fill="#0E1A2B"/>
+  <text x="24" y="42" class="t-title">Figure 2.2 — Policy Authorship &amp; Legislative Capacity Flow</text>
+  <text x="24" y="62" class="t-sub">How external drafting networks fill capacity gaps—and where partisan alignment &amp; staff limit adoption</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#B8934A" stroke-width="1.8"/>
+
+  <!-- Top Flow: Model Legislation Pipeline -->
+  <rect x="28" y="94" width="210" height="120" rx="6" fill="#FFFFFF" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="28" y="94" width="210" height="28" rx="6" fill="#0E1A2B"/>
+  <text x="133" y="113" text-anchor="middle" class="t-white">1. External Drafting</text>
+  <text x="40" y="142" class="t-body">• Policy networks (e.g., ALEC)</text>
+  <text x="40" y="162" class="t-body">• Corporate &amp; advocacy counsel</text>
+  <text x="40" y="182" class="t-body">• Pre-packaged bill language,</text>
+  <text x="48" y="199" class="t-body">talking points &amp; fiscal briefs</text>
+
+  <line x1="238" y1="154" x2="270" y2="154" stroke="#0E1A2B" stroke-width="2.2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="275" y="94" width="210" height="120" rx="6" fill="#FFFFFF" stroke="#3B526B" stroke-width="1.8"/>
+  <rect x="275" y="94" width="210" height="28" rx="6" fill="#3B526B"/>
+  <text x="380" y="113" text-anchor="middle" class="t-white">2. Capacity Asymmetry</text>
+  <text x="287" y="142" class="t-body">• Part-time state legislatures</text>
+  <text x="287" y="162" class="t-body">• Minimal research/legal staff</text>
+  <text x="287" y="182" class="t-body">• Short legislative sessions</text>
+  <text x="287" y="200" class="t-muted">Low-capacity states adopt more</text>
+
+  <line x1="485" y1="154" x2="517" y2="154" stroke="#0E1A2B" stroke-width="2.2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="522" y="94" width="210" height="120" rx="6" fill="#FFFFFF" stroke="#B8934A" stroke-width="2"/>
+  <rect x="522" y="94" width="210" height="28" rx="6" fill="#B8934A"/>
+  <text x="627" y="113" text-anchor="middle" class="t-white">3. Statutory Enactment</text>
+  <text x="534" y="142" class="t-body">• Verbatim or adapted text</text>
+  <text x="534" y="162" class="t-body">• Cross-state diffusion wave</text>
+  <text x="534" y="182" class="t-body">• Shapes tax, labor, utility &amp;</text>
+  <text x="542" y="199" class="t-body">regulatory baseline rules</text>
+
+  <!-- Bottom Comparison: Parallel Federal & Empirical Boundary -->
+  <rect x="28" y="234" width="340" height="118" rx="6" fill="#E6EBF1" stroke="#3B526B" stroke-width="1.5"/>
+  <text x="42" y="258" class="t-sec">Federal Parallel Channels</text>
+  <text x="42" y="280" class="t-body">• Revolving-door lobbying revenue drops ~24%</text>
+  <text x="52" y="297" class="t-body">when former senator exits (Blanes i Vidal 2012)</text>
+  <text x="42" y="317" class="t-body">• OIRA review &amp; FACA advisory committees</text>
+  <text x="42" y="336" class="t-body">• Post-Loper Bright (2024): statutory text decisive</text>
+
+  <rect x="392" y="234" width="340" height="118" rx="6" fill="#F3EBD8" stroke="#B8934A" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="406" y="258" class="t-sec">Empirical Guardrail &amp; Counterexample</text>
+  <text x="406" y="280" class="t-body">• Model bills are NOT automatic corporate dictate:</text>
+  <text x="416" y="297" class="t-body">they routinely stall without partisan alignment.</text>
+  <text x="406" y="317" class="t-body">• Professionalized legislatures with strong staff</text>
+  <text x="416" y="334" class="t-body">reinvent &amp; modify bills (Jansa et al. 2019).</text>
+
+  <line x1="24" y1="366" x2="736" y2="366" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="24" y="382" class="t-cap">Sources: Hertel-Fernandez (2019, State Capture); Jansa, Hansen &amp; Gray (2019); Blanes i Vidal et al. (2012); Loper Bright (2024).</text>
+  <text x="24" y="399" class="t-cap">Limitation: Organizing institutional diagram; model-bill text sharing varies sharply by state legislative professionalism and party control.</text>
+</svg>

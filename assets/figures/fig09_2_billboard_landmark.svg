@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 475" width="760" height="475">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <pattern id="diagHatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#B8934A" fill-opacity="0.32"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#0E1A2B" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="dotPattern" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#3B526B" fill-opacity="0.18"/>
+      <circle cx="4" cy="4" r="1.5" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 12.8px; font-style: italic; fill: #3B526B; }
+      .sec { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: bold; fill: #0E1A2B; letter-spacing: 0.3px; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="475" fill="#F7F3EA"/>
+  <rect x="12" y="12" width="736" height="451" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.8"/>
+  <rect x="18" y="18" width="724" height="439" fill="none" stroke="#B8934A" stroke-width="1.0"/>
+  <text x="32" y="46" class="title">Figure 9.2 — Billboard Hot 100: Week-1 Null vs. 6-Month Landmark Persistence</text>
+  <text x="32" y="67" class="subtitle">Audited 2005–2019 debut cohort (N = 1,150 cleaned lead artists; 273 landmark-period songs excluded to prevent leakage).</text>
+  <line x1="32" y1="78" x2="728" y2="78" stroke="#0E1A2B" stroke-width="1.4"/>
+  <text x="32" y="106" class="sec">PANEL A — INITIAL WEEK-1 DEBUT RANK (NULL RESULT: p = 0.938)</text>
+  <rect x="32" y="118" width="696" height="52" rx="4" fill="#EFE9DC" stroke="#0E1A2B" stroke-width="1.4"/>
+  <text x="48" y="140" class="lbl-bold">Week-1 Debut Rank (#1–40 vs. #76–100):  Difference = -0.44 pp  (SE = 5.72, p = 0.938)</text>
+  <text x="48" y="160" class="small">Initial debut-week chart position alone shows no statistically significant association with 5-year persistence.</text>
+  <text x="32" y="200" class="sec">PANEL B — LEAK-FREE 6-MONTH LANDMARK PEAK -&gt; PROSPECTIVE 5-YR ENTRY</text>
+  <rect x="460" y="206" width="14" height="12" fill="#0E1A2B"/>
+  <text x="480" y="216" class="small">Any Follow-Up Entry</text>
+  <rect x="615" y="206" width="14" height="12" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1"/>
+  <text x="635" y="216" class="small">Follow-Up Top 10</text>
+  <text x="225" y="254" text-anchor="end" class="lbl-bold">Landmark Top 10 (N=177)</text>
+  <rect x="235" y="232" width="360.6" height="22" fill="#0E1A2B"/>
+  <text x="603.6" y="248" class="lbl-bold">64.4%</text>
+  <rect x="235" y="257" width="155.1" height="20" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="398.1" y="272" class="lbl">27.7%</text>
+  <text x="225" y="316" text-anchor="end" class="lbl-bold">Landmark #11–40</text>
+  <rect x="235" y="294" width="255.9" height="22" fill="#0E1A2B"/>
+  <text x="498.9" y="310" class="lbl-bold">45.7%</text>
+  <rect x="235" y="319" width="68.3" height="20" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="311.3" y="334" class="lbl">12.2%</text>
+  <text x="225" y="378" text-anchor="end" class="lbl-bold">Landmark #41–100</text>
+  <rect x="235" y="356" width="187.6" height="22" fill="#0E1A2B"/>
+  <text x="430.6" y="372" class="lbl-bold">33.5%</text>
+  <rect x="235" y="381" width="42.0" height="20" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="285.0" y="396" class="lbl">7.5%</text>
+  <line x1="235" y1="226" x2="235" y2="414" stroke="#0E1A2B" stroke-width="1.5"/>
+  <line x1="32" y1="425" x2="728" y2="425" stroke="#D8D1C2" stroke-width="1.1"/>
+  <text x="32" y="441" class="caption">Source: Audited 65-Year Billboard Hot 100 Archive (Stage 23–25 scripts; bootstrap 95% CIs &amp; HC1 robust SEs).</text>
+  <text x="32" y="457" class="caption">Limitation: Observational cohort; persistence reflects both visibility/reinvestment and unobserved audience appeal.</text>
+</svg>

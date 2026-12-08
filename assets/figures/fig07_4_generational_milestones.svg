@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440">
+
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8D1C2" stroke-width="0.6" opacity="0.6"/>
+    </pattern>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#B8934A" fill-opacity="0.30"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0E1A2B" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dotPattern" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#3B526B" fill-opacity="0.16"/>
+      <circle cx="3.5" cy="3.5" r="1.3" fill="#0E1A2B"/>
+    </pattern>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E1A2B"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: bold; fill: #0E1A2B; }
+      .subtitle { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #3B526B; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #0E1A2B; }
+      .lbl-bold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: bold; fill: #0E1A2B; }
+      .lbl-inv { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: bold; fill: #F7F3EA; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #3B526B; }
+      .caption { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; fill: #3B526B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="440" fill="#F7F3EA"/>
+  <rect x="14" y="14" width="892" height="412" fill="url(#bpGrid)" stroke="#0E1A2B" stroke-width="1.6"/>
+  <rect x="20" y="20" width="880" height="400" fill="none" stroke="#B8934A" stroke-width="0.9"/>
+  <text x="36" y="48" class="title">Figure 7.4 — Changing Generational Milestones (1956–2024)</text>
+  <text x="36" y="68" class="subtitle">Distinguishing age, period, and birth-cohort effects across household formation and young-adult homeownership.</text>
+  <line x1="36" y1="80" x2="884" y2="80" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="44" y="110" class="lbl-bold">MEDIAN AGE AT FIRST MARRIAGE (U.S. CENSUS)</text>
+  <text x="44" y="140" class="lbl">Men: 1956 Low</text>
+  <rect x="44" y="146" width="167.1" height="22" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="219.1" y="162" class="lbl-bold">22.5 yrs</text>
+  <text x="44" y="196" class="lbl">Men: 2024 High</text>
+  <rect x="44" y="202" width="224.3" height="22" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="276.3" y="218" class="lbl-bold">30.2 yrs</text>
+  <text x="44" y="252" class="lbl">Women: 1956 Low</text>
+  <rect x="44" y="258" width="149.3" height="22" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="201.3" y="274" class="lbl-bold">20.1 yrs</text>
+  <text x="44" y="308" class="lbl">Women: 2024 High</text>
+  <rect x="44" y="314" width="212.5" height="22" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="264.5" y="330" class="lbl-bold">28.6 yrs</text>
+  <line x1="455" y1="98" x2="455" y2="375" stroke="#D8D1C2" stroke-width="1.2"/>
+  <text x="480" y="110" class="lbl-bold">YOUNG-ADULT HOMEOWNERSHIP (AGES 25–34)</text>
+  <text x="480" y="140" class="lbl">2003–2007 Peak (Householders)</text>
+  <rect x="480" y="146" width="245.2" height="22" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="733.2" y="162" class="lbl-bold">~46.5%</text>
+  <text x="480" y="196" class="lbl">2015 Trough (Householders)</text>
+  <rect x="480" y="202" width="194.0" height="22" fill="url(#diagHatch)" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="682.0" y="218" class="lbl-bold">~36.8%</text>
+  <text x="480" y="252" class="lbl">2024 Householders (Census)</text>
+  <rect x="480" y="258" width="210.9" height="22" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="698.9" y="274" class="lbl-bold">~40.0%</text>
+  <text x="480" y="308" class="lbl">2024 All Adults 25–34 (Urban Inst.)</text>
+  <rect x="480" y="314" width="152.9" height="22" fill="#0E1A2B" stroke="#0E1A2B" stroke-width="1.2"/>
+  <text x="640.9" y="330" class="lbl-bold">~29.0%</text>
+  <line x1="36" y1="396" x2="884" y2="396" stroke="#D8D1C2" stroke-width="1"/>
+  <text x="36" y="414" class="caption">Source: U.S. Census Historical Marriage Tables (1950–2024); Urban Institute (2024). Reflects schooling, norms, and economics jointly.</text>
+</svg>
