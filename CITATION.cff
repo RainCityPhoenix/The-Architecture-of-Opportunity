@@ -8,15 +8,32 @@ authors:
     orcid: "https://orcid.org/0009-0007-6138-5468"
 version: "0.1"
 date-released: "2026-12-08"
-url: "https://github.com/RainCityPhoenix/The-Architecture-of-Opportunity"
+doi: "10.5281/zenodo.24981357"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24981357"
+    description: "Version 0.1 registered Zenodo DOI"
+  - type: doi
+    value: "10.5281/zenodo.24981356"
+    description: "Zenodo Concept DOI representing all versions"
+url: "https://zenodo.org/records/24981357"
+repository-code: "https://github.com/RainCityPhoenix/The-Architecture-of-Opportunity"
 keywords:
-  - "economics"
-  - "institutional power"
-  - "artificial intelligence"
+  - "Institutional economics"
+  - "structural power"
   - "human potential"
   - "economic mobility"
-  - "independent research"
+  - "time poverty"
+  - "artificial intelligence"
+  - "automation"
+  - "human development"
+  - "political economy"
+  - "creative economy"
+  - "future of work"
+  - "economic opportunity"
+  - "Time Mechanic"
   - "public policy"
+  - "social science"
 preferred-citation:
   type: book
   title: "The Architecture of Opportunity: Time, Power, Talent, and the Hidden Economics of Human Advancement"
@@ -28,5 +45,8 @@ preferred-citation:
   year: 2026
   month: 12
   date-released: "2026-12-08"
-  url: "https://github.com/RainCityPhoenix/The-Architecture-of-Opportunity"
+  doi: "10.5281/zenodo.24981357"
+  publisher:
+    name: "Zenodo"
+  url: "https://zenodo.org/records/24981357"
   notes: "December 2026 Preliminary Public Reading Edition (Version 0.1). Copyright 2026 Valentina Jewel Page, All Rights Reserved. Not peer-reviewed; full direct human-source verification and independent numerical replication remain pending."
